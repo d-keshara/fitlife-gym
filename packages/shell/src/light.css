@@ -1,0 +1,71 @@
+/* Light theme for the owner-dashboard shell (the look of the Business
+   Management System ad): white cards on a soft grey page, navy sidebar,
+   blue accent. Apps opt in with <html class="light">; Pulse stays dark. */
+
+html.light .sh, html.light .ov {
+  --bg: #F5F7FB; --side: #0B1B33; --card: #FFFFFF; --row: #FFFFFF; --line: #E5EAF2; --line-2: #D6DEEA;
+  --text: #0F172A; --mute: #64748B; --mute-2: #475569; --track: #EEF2F7; --hover: #F1F5FB;
+  --paid: #16A34A; --due: #DC2626; --info: #0B4FC4; --warn: #D97706; --wa: #16A34A;
+  --accent: #0B4FC4; --accent-2: #1D6FE0;
+  color-scheme: light;
+}
+html.light body { background: #F5F7FB; }
+
+/* sidebar stays navy */
+html.light .sh-side { color: #AFC0DA; }
+html.light .sh-link { color: #AFC0DA; }
+html.light .sh-link:hover { background: #12264A; color: #fff; }
+html.light .sh-link.on { background: #12264A; color: #fff; box-shadow: inset 3px 0 0 #12B5D6; }
+html.light .sh-link.on svg { color: #12B5D6; }
+html.light .sh-link em { background: #1E3A66; color: #fff; }
+html.light .sh-me { border-top-color: #1C2F52; color: #fff; }
+html.light .sh-me small { color: #8FA3C4; }
+html.light .sh-out { color: #8FA3C4; }
+html.light .sh-out:hover { background: #12264A; color: #fff; }
+
+/* surfaces get a hairline border instead of a darker fill */
+html.light .card, html.light .stat, html.light .tbl { border: 1px solid var(--line); }
+html.light .stat > span { color: var(--mute); }
+html.light .stat > b { color: var(--text); }
+html.light .stat.click:hover { background: #FAFCFF; border-color: #C9D6EA; }
+
+html.light .pill.paid { background: #DCFCE7; color: #15803D; }
+html.light .pill.due { background: #FEE2E2; color: #DC2626; }
+html.light .pill.info { background: #DBEAFE; color: #0B4FC4; }
+html.light .pill.warn { background: #FEF3C7; color: #B45309; }
+html.light .pill.mute { background: #F1F5F9; color: #475569; }
+
+html.light .btn.line { border-color: var(--line-2) !important; background: #fff; }
+html.light .btn.line:hover { border-color: #B8C4D6 !important; background: #F8FAFD; }
+html.light .btn.fill:hover { background: #0A43A8 !important; }
+html.light .btn.wa { border-radius: 8px; }
+html.light .btn.wa:hover { background: #15803D !important; }
+html.light .btn.ghost { color: var(--mute-2) !important; }
+html.light .btn.ghost:hover { color: var(--text) !important; }
+html.light .btn.danger { border-color: rgba(220,38,38,.35) !important; color: #DC2626 !important; background: #fff; }
+
+html.light .seg { background: #EEF2F7; }
+html.light .seg button.on { background: #fff; color: var(--text); box-shadow: 0 1px 2px rgba(15,23,42,.08); }
+html.light .chip { color: var(--mute-2); background: #fff; }
+html.light .chip:hover { color: var(--text); }
+html.light .chip.on { background: #0B1B33; color: #fff; border-color: #0B1B33 !important; }
+html.light .search { background: #fff; border: 1px solid var(--line); }
+html.light .search:focus-within { box-shadow: 0 0 0 3px rgba(29,111,224,.15); border-color: #9DB7E8; }
+
+html.light .tr { border-top-color: #EEF2F7; }
+html.light .cb { border-color: #B8C4D6 !important; }
+html.light .cb.on { color: #fff; }
+
+html.light .field input, html.light .field select, html.light .field textarea { background: #fff; }
+html.light .ov { background: rgba(15,23,42,.38); }
+html.light .modal { box-shadow: 0 30px 60px -24px rgba(15,23,42,.35); border-color: var(--line); }
+html.light .drawer { border-left-color: var(--line); }
+html.light .x:hover { color: var(--text); }
+
+html.light .toast { background: #0B1B33; border-color: #1C2F52; }
+html.light .toast.ok svg { color: #4ADE80; } html.light .toast.err svg { color: #FCA5A5; }
+
+html.light .hbars > div { color: var(--mute-2); }
+html.light .hbars b, html.light .legend b, html.light .donut-l b { color: var(--text); }
+html.light .legend { color: var(--mute-2); }
+html.light .cols em { color: var(--mute-2); }

@@ -1,0 +1,12 @@
+node_modules
+dist
+design
+.netlify
+.vite
+e2e/fitlife_shots
+__pycache__
+*.log
+.DS_Store
+Thumbs.db
+.claude
+CLAUDE.md

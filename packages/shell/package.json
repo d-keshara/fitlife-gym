@@ -1,0 +1,10 @@
+{
+  "name": "@demo/shell",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./styles.css": "./src/styles.css",
+    "./light.css": "./src/light.css"
+  }
+}

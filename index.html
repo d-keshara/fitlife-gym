@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FitLife Club · Gym in Anuradhapura (demo)</title>
+  <meta name="description" content="Demo website for a gym management system: plans and prices, opening and ladies-only hours, class timetable, personal training and online joining.">
+  <meta name="theme-color" content="#0B1B33">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/site/site.css">
+</head>
+<body>
+  <div class="bar"><div class="in">
+    <span class="open" id="open-now"><i></i>Open now</span><span id="open-next"></span>
+    <span class="hide" id="ladies-line">Ladies-only <b>9:30–11:30 am</b> and <b>3–5 pm</b></span>
+    <span class="r hide">Front desk <a href="tel:0250000000">025 000 0000</a> · WhatsApp <a href="https://wa.me/94700000000">070 000 0000</a></span>
+  </div></div>
+
+  <nav class="top" id="top"><div class="in">
+    <a class="logo" href="#home"><i><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"/></svg></i>FitLife Club</a>
+    <a class="l" href="#home">Home</a><a class="l" href="#plans">Plans</a><a class="l" href="#hours">Hours</a><a class="l" href="#classes">Classes</a><a class="l" href="#training">Personal training</a><a class="l" href="#contact">Contact</a>
+    <span class="sp"></span>
+    <a class="btn g" href="app/#/me">Member login</a>
+    <a class="btn p" href="join.html">Join online</a>
+  </div></nav>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="copy">
+        <div class="eyebrow">Anuradhapura's training floor</div>
+        <h1 class="display">Stronger<br>every <span class="b">week.</span></h1>
+        <p class="lead">Free weights, machines and real coaches. Ladies-only hours every day, classes from Zumba to CrossFit, and a plan for every budget.</p>
+        <div class="ctas">
+          <a class="btn p" href="join.html"><span>Join online<span class="long"> in 2 minutes</span></span></a>
+          <a class="btn w" href="https://wa.me/94700000000?text=Hi%20FitLife%2C%20I%27d%20like%20to%20know%20more"><svg width="16" height="16" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.5.5c-.2.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.2.1.2.6-.1 1.2Z"/></svg>WhatsApp us</a>
+        </div>
+        <div class="hplans" id="hero-plans"></div>
+      </div>
+      <div class="pics">
+        <figure class="big"><img src="img/hero-gym.webp" alt="Weight machines and racks on the FitLife training floor" fetchpriority="high"><figcaption>Strength floor · machines, racks and free weights</figcaption></figure>
+        <figure><img src="img/hands-chalk.webp" alt="Chalked hands before a lift"></figure>
+        <figure><img src="img/dumbbells.webp" alt="Rack of dumbbells"></figure>
+      </div>
+    </section>
+
+    <section class="facts">
+      <div><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span><b>5 am – 10 pm</b>Mon–Sat · Sunday 6 am – 12 pm</span></div>
+      <div><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M12 12v9M9 18h6"/></svg><span><b>Ladies-only hours</b>9:30–11:30 am and 3–5 pm, Mon–Sat</span></div>
+      <div><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12h8M12 8v8"/></svg><span><b id="fact-classes">Weekly classes</b>Zumba, CrossFit, yoga and more</span></div>
+      <div><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><b>No. 00 Demo Road</b>New Town, Anuradhapura</span></div>
+    </section>
+
+    <section class="sec reveal" id="plans">
+      <header class="sh">
+        <div><span class="num">01</span><h2 class="display">Plans and prices</h2></div>
+        <p>One price list, no hidden extras. Every full plan includes all classes. Pay at the desk or online.</p>
+      </header>
+      <div class="plan-grid" id="plan-grid"></div>
+      <p class="fine" id="plan-fine"></p>
+    </section>
+
+    <section class="sec band reveal" id="hours">
+      <header class="sh">
+        <div><span class="num">02</span><h2 class="display">Hours</h2></div>
+        <p>The door scanner follows these hours, so your card works exactly when your plan allows.</p>
+      </header>
+      <div class="hours">
+        <div class="week" id="week"></div>
+        <aside class="busy">
+          <div class="busy-h"><b id="busy-title">Usually busy today</b><span id="busy-note"></span></div>
+          <div class="busy-chart" id="busy-chart"></div>
+          <div class="busy-x"><span>5 am</span><span>9 am</span><span>1 pm</span><span>5 pm</span><span>9 pm</span></div>
+          <p class="busy-src">From the last four weeks of door check-ins. <i></i>Ladies-only hours</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="sec reveal" id="classes">
+      <header class="sh">
+        <div><span class="num">03</span><h2 class="display">Classes this week</h2></div>
+        <p><span id="week-range"></span>. Members book a spot in the FitLife app, up to 7 days ahead. <a href="app/#/me">Open the member app</a></p>
+      </header>
+      <div class="tt" id="tt"></div>
+      <div class="ttm" id="ttm"></div>
+    </section>
+
+    <section class="sec band reveal" id="training">
+      <header class="sh">
+        <div><span class="num">04</span><h2 class="display">Personal training</h2></div>
+        <p>One coach, a plan written for you, and your progress logged after every session.</p>
+      </header>
+      <div class="pt">
+        <div class="coaches" id="coaches"></div>
+        <div class="packs" id="packs"></div>
+      </div>
+    </section>
+
+    <section class="sec reveal" id="floor">
+      <header class="sh">
+        <div><span class="num">05</span><h2 class="display">On the floor</h2></div>
+        <p>Air-conditioned, cleaned every hour, with lockers, showers and parking for members.</p>
+      </header>
+      <div class="floor">
+        <figure><img src="img/free-weights.webp" alt="Dumbbell rack" loading="lazy"><figcaption><b>Free weights</b>Dumbbells 2.5–40 kg, benches, racks</figcaption></figure>
+        <figure><img src="img/cardio.webp" alt="Bikes and rowers in a conditioning area" loading="lazy"><figcaption><b>Cardio and conditioning</b>Bikes, rowers, treadmills</figcaption></figure>
+        <figure><img src="img/studio.webp" alt="Studio with mats and stability balls" loading="lazy"><figcaption><b>Studio</b>Zumba, yoga and stretch classes</figcaption></figure>
+        <figure><img src="img/rings.webp" alt="Gymnastic rings hanging from a rig" loading="lazy"><figcaption><b>Functional zone</b>Rig, rings, kettlebells, sleds</figcaption></figure>
+      </div>
+      <ul class="amen">
+        <li>Lockers and showers</li><li>Drinking water</li><li>Parking for bikes and cars</li><li>Body-weight and fat scale</li><li>Separate ladies' changing room</li><li>Card or QR entry</li>
+      </ul>
+    </section>
+
+    <section class="sec reveal" id="contact">
+      <div class="visit">
+        <div class="map">
+          <iframe title="FitLife Club on the map" loading="lazy" referrerpolicy="no-referrer"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=80.3990%2C8.3270%2C80.4200%2C8.3410&amp;layer=mapnik&amp;marker=8.3340%2C80.4095"></iframe>
+        </div>
+        <div class="vpanel">
+          <span class="num">06</span>
+          <h2 class="display">Come and see the floor</h2>
+          <p>Drop in any time we're open. A coach shows you around; bring your NIC if you want to join on the spot.</p>
+          <dl>
+            <dt>Address</dt><dd>No. 00 Demo Road, New Town, Anuradhapura</dd>
+            <dt>Front desk</dt><dd><a href="tel:0250000000">025 000 0000</a></dd>
+            <dt>WhatsApp</dt><dd><a href="https://wa.me/94700000000">070 000 0000</a></dd>
+            <dt>Today</dt><dd id="today-hours"></dd>
+          </dl>
+          <div class="vbtns">
+            <a class="btn p" href="join.html">Join online</a>
+            <a class="btn o" href="https://www.openstreetmap.org/directions?to=8.3340%2C80.4095" target="_blank" rel="noopener">Directions</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot"><div class="in">
+    <span><b>FitLife Club</b> · Anuradhapura</span>
+    <span class="demo">Demo website with sample data. It resets every day.</span>
+    <span class="sp"></span>
+    <a href="https://www.oreveon.com">Website and system by D. Kezara</a>
+    <a class="btn p sys" href="app/"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Open the gym system</a>
+  </div></footer>
+
+  <script type="module" src="/src/site/home.ts"></script>
+</body>
+</html>
