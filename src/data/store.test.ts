@@ -167,6 +167,6 @@ describe('FitLife store', () => {
     const due = doc.members.filter(x => status(doc, x.id).state === 'expiring').slice(0, 5);
     const sent = await store.sendRenewalReminders(due.map(x => x.id));
     expect(sent).toHaveLength(due.length);
-    expect(sent[0]!.body).toContain('fitlife.oreveon.com/pay/');
+    expect(sent[0]!.body).toContain('fitlife.dkezara.com/pay/');
   });
 });

@@ -1,5 +1,5 @@
 // FitLife Club brand and the gym's rules. Contact details are demo
-// placeholders shared with the other Oreveon demos.
+// placeholders shared with the other D Kezara demos.
 
 import type { GymConfig } from '@demo/data';
 import { rupees } from '@demo/engine-membership';
@@ -11,7 +11,7 @@ export const STORE_VERSION = 5;
 const MON_SAT = [1, 2, 3, 4, 5, 6];
 
 export const gym: GymConfig = {
-  brand: { name: 'FitLife Club', short: 'FitLife', site: 'fitlife.oreveon.com', phone: '070 000 0000' },
+  brand: { name: 'FitLife Club', short: 'FitLife', site: 'fitlife.dkezara.com', phone: '070 000 0000' },
   receiptPrefix: 'FL',
   memberPrefix: 'FL',
   address: 'No. 00 Demo Road, New Town, Anuradhapura',
@@ -70,5 +70,5 @@ export const contact = {
   desk: '025 000 0000',
   whatsapp: '070 000 0000',
   whatsappIntl: '94700000000',
-  maker: { name: 'D. Kezara', site: 'https://www.oreveon.com' },
+  maker: { name: 'D Kezara', site: 'https://dkezara.com' },
 };

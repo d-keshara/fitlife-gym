@@ -1,4 +1,4 @@
-// Public pay page: the link in WhatsApp reminders (fitlife.oreveon.com/pay/FL-0123).
+// Public pay page: the link in WhatsApp reminders (fitlife.dkezara.com/pay/FL-0123).
 // No login: the member number shows only the first name, the plan and what is due.
 
 import { useState } from 'react';
@@ -49,7 +49,7 @@ export function PayPage({ memberNo }: { memberNo: string }) {
             <button className="pp-pay" onClick={() => setCheckout(true)}>Pay {lkr(owed || plan.price)}</button>
           </>
         ) : code.trim().length >= 4 ? <p className="pp-who">No member with that number.</p> : <p className="pp-who">Enter the FL number on your card or in the reminder message.</p>}
-        <p className="pp-note">Demo payment page by <a href="https://www.oreveon.com">D. Kezara</a>. No card is charged.</p>
+        <p className="pp-note">Demo payment page by <a href="https://dkezara.com">D Kezara</a>. No card is charged.</p>
       </div>
       {checkout && x && (
         <Checkout amount={owed || plan.price} what={owed ? 'balance' : `${plan.name} membership`} onClose={() => setCheckout(false)}

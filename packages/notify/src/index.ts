@@ -23,7 +23,7 @@ export interface Message {
 export interface Brand {
   name: string; // "Pulse Institute"
   short: string; // "Pulse"
-  site: string; // "pulse.oreveon.com"
+  site: string; // "pulse.dkezara.com"
   phone: string;
 }
 

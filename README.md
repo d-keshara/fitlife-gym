@@ -1,7 +1,7 @@
 # FitLife Club — gym website & management system demo
 
 A demo website and gym management system for a gym in Anuradhapura: public site, online joining, and a full system for the owner, front desk, trainers, members and the door tablet.
-Built by D. Kezara (Oreveon Technologies). FitLife Club is not a real business; names, numbers and address are samples.
+Built by D Kezara (https://dkezara.com). FitLife Club is not a real business; names, numbers and address are samples.
 
 ## What's inside
 - **Public website** — plans and prices, opening and ladies-only hours with a "usually busy" chart, live class timetable with spots left, coaches and PT packs, map.
